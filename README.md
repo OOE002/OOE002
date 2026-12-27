@@ -1,16 +1,15 @@
-## Hi there 👋
+<!-- profile:generated -->
+# Hi, I'm OOE002
 
-<!--
-**OOE002/OOE002** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Working on OOE002 projects and keeping notes in the open.
 
-Here are some ideas to get you started:
+### Currently working on
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Building and documenting small projects.
+
+<img src="https://github-readme-stats.vercel.app/api?username=OOE002&show_icons=true&hide_title=true&theme=gruvbox" height="150" />
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=OOE002&theme=gruvbox" />
+
+<img src="https://streak-stats.demolab.com?user=OOE002&theme=gruvbox&hide_border=true" height="150" />
+

@@ -13,3 +13,11 @@ Working on OOE002 projects and keeping notes in the open.
 
 <img src="https://streak-stats.demolab.com?user=OOE002&theme=gruvbox&hide_border=true" height="150" />
 
+<!-- docs:configuration:20657e12 -->
+## Configuration
+
+Runtime settings are read from configuration files and environment variables.
+
+- Prefer environment variables in CI and production.
+- Restart the process after changing connection settings.
+<!-- /docs:configuration:20657e12 -->
